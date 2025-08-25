@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+</head>
+<style>
+    body  {
+        font-family: 'Courier New', Courier, monospace;
+        margin: 20px;
+        background: cornsilk;
+    }
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 15px;
+    }
+    .gallery img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow:0 4px 6px rgb(11, 106, 109);
+        transition: transform (0.3s);
+    }
+    .gallery img.hover {
+        transform: scale(1.05);
+    }
+    @media (min-width: 700px) {
+        .gallery {
+            grid-template-rows: repeat(4 image in one row);
+        }
+    }
+</style>
+<body>
+    <h2>IMAGE GALLERY </h2>
+    <div class="gallery">
+        <img src="img1.jpg" alt="asthetic 1">
+        <img src="aleksandr-popov-UUJzCuHUfYI-unsplash.jpg" alt="asthetic 2">
+        <img src="arun-clarke--7EBIvSTG-k-unsplash.jpg" alt="asthetic 3">
+        <img src="vanessa-serpas-S4fYv5LQ4_A-unsplash.jpg" alt="asthetic 4">
+    </div> 
+    </body>
+</html>
